@@ -7,7 +7,7 @@
 
 Name:       dkms-%{dkms_name}
 Version:    0^%{date}git%{shortcommit}
-Release:    12%{?dist}
+Release:    13%{?dist}
 Summary:    Kernel drivers for the IPU 6 and sensors
 License:    GPLv3
 URL:        https://github.com/intel/ipu6-drivers
@@ -50,6 +50,10 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Thu Jul 09 2026 Simone Caronni <negativo17@gmail.com> - 0^20260617git0d5ba31-13
+- Use a running module index in dkms.conf so records stay contiguous when
+  modules are version-gated out (fixes "No BUILT_MODULE_NAME for record #N").
+
 * Thu Jul 09 2026 Simone Caronni <negativo17@gmail.com> - 0^20260617git0d5ba31-12
 - Add the missing gc5035 sensor module to dkms.conf.
 
