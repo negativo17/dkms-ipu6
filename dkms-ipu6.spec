@@ -7,7 +7,7 @@
 
 Name:       dkms-%{dkms_name}
 Version:    0^%{date}git%{shortcommit}
-Release:    13%{?dist}
+Release:    14%{?dist}
 Summary:    Kernel drivers for the IPU 6 and sensors
 License:    GPLv3
 URL:        https://github.com/intel/ipu6-drivers
@@ -50,6 +50,9 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Mon Jul 13 2026 Simone Caronni <negativo17@gmail.com> - 0^20260617git0d5ba31-14
+- Do not build the imx471 sensor module on kernel 7.1 and newer.
+
 * Thu Jul 09 2026 Simone Caronni <negativo17@gmail.com> - 0^20260617git0d5ba31-13
 - Use a running module index in dkms.conf so records stay contiguous when
   modules are version-gated out (fixes "No BUILT_MODULE_NAME for record #N").
