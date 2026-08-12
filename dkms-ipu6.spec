@@ -1,13 +1,13 @@
-%global commit 0d5ba31069ead844e231ed1ac637ac8ef571d63a
+%global commit c09fa9a6e98b951ea4ab9d4100aa85281a659074
 %global shortcommit %{sub %{commit} 1 7}
-%global date 20260617
+%global date 20260713
 
 %global debug_package %{nil}
 %global dkms_name ipu6
 
 Name:       dkms-%{dkms_name}
 Version:    0^%{date}git%{shortcommit}
-Release:    14%{?dist}
+Release:    1%{?dist}
 Summary:    Kernel drivers for the IPU 6 and sensors
 License:    GPLv3
 URL:        https://github.com/intel/ipu6-drivers
@@ -50,6 +50,9 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Wed Aug 12 2026 Simone Caronni <negativo17@gmail.com> - 0^20260713gitc09fa9a-1
+- Update to latest snapshot.
+
 * Mon Jul 13 2026 Simone Caronni <negativo17@gmail.com> - 0^20260617git0d5ba31-14
 - Do not build the imx471 sensor module on kernel 7.1 and newer.
 
