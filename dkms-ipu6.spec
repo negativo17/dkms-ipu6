@@ -1,6 +1,6 @@
-%global commit c09fa9a6e98b951ea4ab9d4100aa85281a659074
+%global commit 71bddb5158fb7f0bd244ad7aa6b2efab024531a7
 %global shortcommit %{sub %{commit} 1 7}
-%global date 20260713
+%global date 20260819
 
 %global debug_package %{nil}
 %global dkms_name ipu6
@@ -50,6 +50,9 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Sun Sep 06 2026 Simone Caronni <negativo17@gmail.com> - 0^20260819git71bddb5-1
+- Update to latest snapshot.
+
 * Wed Aug 12 2026 Simone Caronni <negativo17@gmail.com> - 0^20260713gitc09fa9a-1
 - Update to latest snapshot.
 
