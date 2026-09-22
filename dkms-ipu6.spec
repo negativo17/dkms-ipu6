@@ -7,7 +7,7 @@
 
 Name:       dkms-%{dkms_name}
 Version:    0^%{date}git%{shortcommit}
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    Kernel drivers for the IPU 6 and sensors
 License:    GPLv3
 URL:        https://github.com/intel/ipu6-drivers
@@ -50,6 +50,9 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Tue Sep 22 2026 Simone Caronni <negativo17@gmail.com> - 0^20260819git71bddb5-2
+- Enable AUTOINSTALL in dkms.conf.
+
 * Sun Sep 06 2026 Simone Caronni <negativo17@gmail.com> - 0^20260819git71bddb5-1
 - Update to latest snapshot.
 

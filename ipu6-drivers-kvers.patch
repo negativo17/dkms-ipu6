@@ -1,7 +1,7 @@
 diff -Naur ipu6-drivers-0d5ba31069ead844e231ed1ac637ac8ef571d63a.old/dkms.conf ipu6-drivers-0d5ba31069ead844e231ed1ac637ac8ef571d63a/dkms.conf
 --- ipu6-drivers-0d5ba31069ead844e231ed1ac637ac8ef571d63a.old/dkms.conf	2026-06-17 10:26:49.000000000 +0200
 +++ ipu6-drivers-0d5ba31069ead844e231ed1ac637ac8ef571d63a/dkms.conf	2026-07-23 17:07:27.785124420 +0200
-@@ -1,9 +1,6 @@
+@@ -1,9 +1,7 @@
 -PACKAGE_NAME=ipu6-drivers
 -PACKAGE_VERSION=0.0.0
 +PACKAGE_NAME=ipu6
@@ -9,7 +9,7 @@ diff -Naur ipu6-drivers-0d5ba31069ead844e231ed1ac637ac8ef571d63a.old/dkms.conf i
  
 -MAKE="make KERNELRELEASE=$kernelver KERNEL_SRC=$kernel_source_dir"
 -CLEAN="make KERNELRELEASE=$kernelver KERNEL_SRC=$kernel_source_dir clean"
--AUTOINSTALL="yes"
+ AUTOINSTALL="yes"
  BUILD_EXCLUSIVE_CONFIG="CONFIG_VIDEO_V4L2_I2C"
  
  version_lt() {
