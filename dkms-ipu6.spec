@@ -7,7 +7,7 @@
 
 Name:       dkms-%{dkms_name}
 Version:    0^%{date}git%{shortcommit}
-Release:    1%{?dist}
+Release:    2%{?dist}
 Summary:    Kernel drivers for the IPU 6 and sensors
 License:    GPLv3
 URL:        https://github.com/intel/ipu6-drivers
@@ -18,6 +18,8 @@ Patch0:     ipu6-drivers-kvers.patch
 
 Provides:   %{dkms_name}-kmod = %{version}
 Requires:   dkms
+Requires(post): dkms
+Requires(preun): dkms
 
 %description
 Kernel drivers for the IPU 6 and sensors. It supports MIPI cameras through the
@@ -50,6 +52,9 @@ dkms remove -m %{dkms_name} -v %{version} -q --all || :
 %{_usrsrc}/%{dkms_name}-%{version}
 
 %changelog
+* Mon Nov 30 2026 Simone Caronni <negativo17@gmail.com> - 0^20261104gite52f5e8-2
+- Require dkms for the scriptlets.
+
 * Sun Nov 08 2026 Simone Caronni <negativo17@gmail.com> - 0^20261104gite52f5e8-1
 - Update to latest snapshot.
 
